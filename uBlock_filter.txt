@@ -2,6 +2,7 @@
 ||examplegambling.com^
 ||badsite.com^
 ||*.pornhub.com^
+||*.vnexpress.net^
 /porn/
 /gamble/
 /slot/

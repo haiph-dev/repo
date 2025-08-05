@@ -1,0 +1,7 @@
+! Block specific keywords/domains
+||examplegambling.com^
+||badsite.com^
+||*.pornhub.com^
+/porn/
+/gamble/
+/slot/
